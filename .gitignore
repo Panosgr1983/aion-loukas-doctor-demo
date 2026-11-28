@@ -1,0 +1,13 @@
+# AION standard — build artifacts δεν ανεβαίνουν ποτέ
+node_modules/
+dist/
+build/
+.vercel/
+.next/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db
