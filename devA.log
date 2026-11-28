@@ -1,0 +1,56 @@
+
+> loukas-doctor@1.0.0 dev
+> vite --port 5199
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m208[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5199[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m11:04:00 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:04:00 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:04:00 μ.μ.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m11:04:00 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:04:00 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:04:03 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:04:03 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:04:04 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:04:04 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:04:06 μ.μ.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m11:04:07 μ.μ.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m11:04:07 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:04:07 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:04:07 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:04:07 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:04:08 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:04:08 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:04:09 μ.μ.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m11:04:09 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:04:09 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:04:09 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:04:09 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:04:10 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:04:10 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:06:10 μ.μ.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/Header.jsx, /src/components/Services.jsx, /src/components/Contact.jsx, /src/components/Booking.jsx, /src/components/CallBar.jsx, /src/components/Footer.jsx, /src/components/Intro.jsx, /src/components/Doctor.jsx, /src/components/Approach.jsx, /src/components/Hero.jsx[22m
+[2m11:06:10 μ.μ.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Contact.jsx, /src/index.css[22m
+[2m11:06:11 μ.μ.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/Header.jsx, /src/components/Services.jsx, /src/components/Contact.jsx, /src/components/Booking.jsx, /src/components/CallBar.jsx, /src/components/Footer.jsx, /src/components/Intro.jsx, /src/components/Doctor.jsx, /src/components/Approach.jsx, /src/components/Hero.jsx[22m
+[2m11:06:11 μ.μ.[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Contact.jsx, /src/index.css[22m
+[2m11:06:11 μ.μ.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/BookingForm.jsx[22m
+[2m11:06:11 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:06:11 μ.μ.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/data/bookingCopy.js[22m
+[2m11:06:11 μ.μ.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/mockApi.js[22m
+[2m11:06:11 μ.μ.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/validate.js[22m
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+[2m11:06:11 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:06:11 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:06:11 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:06:14 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:06:14 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:06:15 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:06:15 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:06:40 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:06:40 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:06:40 μ.μ.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m11:06:40 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m11:06:40 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
