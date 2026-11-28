@@ -1,0 +1,34 @@
+
+> loukas-doctor@1.0.0 dev
+> vite --port 5199
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m185[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5199[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m10:51:15 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+[2m10:51:15 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m10:51:16 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m10:51:16 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m10:51:18 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m10:51:18 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m10:51:18 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m10:51:18 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m10:51:20 μ.μ.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m10:51:20 μ.μ.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m10:51:20 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m10:51:20 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m10:51:20 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m10:51:20 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m10:51:21 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m10:51:21 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m10:51:22 μ.μ.[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m10:51:22 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m10:51:22 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m10:51:22 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m10:51:22 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
+[2m10:51:22 μ.μ.[22m [36m[1m[vite][22m[39m [32m.env.local changed, restarting server...[39m
+[2m10:51:22 μ.μ.[22m [36m[1m[vite][22m[39m server restarted.
